@@ -61,6 +61,16 @@
                 }
             ]
         },
+        "professionalLicensing": {
+            "title": "Colegiatura Profesional",
+            "description": "Actualmente, me encuentro incorporado al Colegio de Profesionales en Informática y Computación. Este colegio de profesionales tiene como misión promover el progreso de sus miembros y el uso ético de la tecnología. Adicionalmente, soy miembro de la Comisión Regional de Limón, por lo que cualquier evento relacionado con la provincia de Limón y el software se pueden comunicar conmigo o escribir a cualquiera de los correos que se muestran en la tabla.",
+            "licensingId": "Número de colegiado",
+            "emailCPIC": "Correo electrónico",
+            "emailCommission": "Correo de la comisión regional de Limón",
+            "webSiteCommission": "Sition web de la Comisión Regional de Limón",
+            "webSiteCollege": "Sitio web del Colegio de Profesionales",
+            "nameInstitute": "Nombre del colegio"
+        },
         "certificates": {
             "courses": {
                 "attentionToEmotionalAndAcademicNeeds": {
@@ -82,6 +92,16 @@
                     "description": "Certificado por haber impartido tutorías del curso Taller de Programación, impartido en el Centro Académico de Limón del Instituto Tecnológico de Costa Rica durante el primer semestre del 2023.",
                     "institute": "Instituto Tecnológico de Costa Rica",
                     "title": "Tutoría - Taller de Programación"
+                },
+                "developWebWithJavaScript": {
+                    "description": "Curso de Desarrollo Web con JavaScript que pretende fortalecer las habilidades de desarrollo web en frameworks de uso común",
+                    "institute": "G-Talent",
+                    "title": "Desarrollo De Aplicaciones Web Con JavaScript"
+                },
+                "excelBasicToAvancedAndPowerBI": {
+                    "description": "Curso de Microsoft para reforzar el conocimiento en la herramienta y ofimática, además utilizar Power BI para crear reportes empresariales",
+                    "institute": "G-Talent",
+                    "title": "Microsoft Excel básico hasta avanzado y Power BI"
                 }
             },
             "title": "Certificados",

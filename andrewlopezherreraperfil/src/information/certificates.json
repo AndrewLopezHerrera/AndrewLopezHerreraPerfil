@@ -18,5 +18,15 @@
         "name": "attentionToEmotionalAndAcademicNeeds",
         "instituteImage": "assets/institutes/teclogo.webp",
         "pdf": "Certificado_Capacitación_Tutorías.pdf"
+    },
+    {
+        "name": "developWebWithJavaScript",
+        "instituteImage": "assets/institutes/G-Talent-Logo.jpg",
+        "pdf": "certificado-desarrollo-de-aplicaciones-web-con-javascript-edicion-2024-528737829092.pdf"
+    },
+    {
+        "name": "excelBasicToAvancedAndPowerBI",
+        "instituteImage": "assets/institutes/G-Talent-Logo.jpg",
+        "pdf": "certificado-microsoft-excel-basico-hasta-avanzado-y-power-bi-697787711716.pdf"
     }
 ]

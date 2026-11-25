@@ -61,6 +61,17 @@
         }
       ]
     },
+    "professionalLicensing": {
+      "title": "Professional Licensing",
+      "description": "I am currently registered with the Association of Professionals in Informatics and Computing (CPIC). This professional association's mission is to promote the progress of its members and the ethical use of technology. Additionally, I am a member of the Limón Regional Commission, so you can contact me regarding any software-related events in the province of Limón.",
+      "licensingId": "License number",
+      "emailCPIC": "Email address",
+      "phonenumber": "Phone number",
+      "emailCommission": "Limón Regional Commission email",
+      "webSiteCommission": "Limón Regional Commission website",
+      "webSiteCollege": "Professional Association website",
+      "nameInstitute": "Association name"
+    },
     "certificates": {
       "courses": {
         "attentionToEmotionalAndAcademicNeeds": {
@@ -82,6 +93,16 @@
           "description": "Certified for tutoring the Programming Workshop course, taught at the Limón Academic Center of the Instituto Tecnológico de Costa Rica during the first semester of 2023.",
           "institute": "Instituto Tecnológico de Costa Rica",
           "title": "Tutoring - Programming Workshop"
+        },
+        "developWebWithJavaScript": {
+          "description": "Web Development course with JavaScript aimed at strengthening web development skills in commonly used frameworks",
+          "institute": "G-Talent",
+          "title": "Web Application Development With JavaScript"
+        },
+        "excelBasicToAvancedAndPowerBI": {
+          "description": "Microsoft course to reinforce knowledge of the tool and office software, as well as using Power BI to create business reports",
+          "institute": "G-Talent",
+          "title": "Microsoft Excel Basic to Advanced and Power BI"
         }
       },
       "title": "Certificates",

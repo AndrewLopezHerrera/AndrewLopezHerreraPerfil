@@ -103,6 +103,74 @@
     margin-top: 40px;
 }
 
+.professionalSection {
+  width: 98%;
+  margin: 0 auto;
+}
+
+.profileTittles {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.professionalTable {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #ffffff;
+  margin-top: 2%;
+}
+
+.professionalRow {
+  display: grid;
+  grid-template-columns: minmax(150px, 35%) minmax(0, 1fr);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.professionalRow:last-child {
+  border-bottom: none;
+}
+
+.professionalRow:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.professionalLabel {
+  padding: 0.85rem 1rem;
+  font-weight: 600;
+  color: #334155;
+  border-right: 1px solid #e2e8f0;
+  overflow-wrap: anywhere;
+}
+
+.professionalValue {
+  padding: 0.85rem 1rem;
+  color: #0f172a;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .professionalRow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .professionalLabel {
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0.65rem 0.85rem 0.35rem;
+    font-size: 0.9rem;
+  }
+
+  .professionalValue {
+    padding: 0.35rem 0.85rem 0.7rem;
+    font-size: 0.95rem;
+  }
+}
+
 @media (max-width: 480px) { /* Celulares pequeños */
     /* Estilos para pantallas muy pequeñas */
     .presentationName {
