@@ -102,6 +102,11 @@
                     "description": "Curso de Microsoft para reforzar el conocimiento en la herramienta y ofimática, además utilizar Power BI para crear reportes empresariales",
                     "institute": "G-Talent",
                     "title": "Microsoft Excel básico hasta avanzado y Power BI"
+                },
+                "scrumMasterCertificacion": {
+                    "description": "Curso preparatorio enfocado en el dominio del marco de trabajo ágil Scrum, los roles, eventos y artefactos, diseñado para obtener la certificación internacional Professional Scrum Master I (PSM I) de Scrum.org.",
+                    "institute": "G-Talent",
+                    "title": "Professional Scrum Master PSM 1 Certificación"
                 }
             },
             "title": "Certificados",

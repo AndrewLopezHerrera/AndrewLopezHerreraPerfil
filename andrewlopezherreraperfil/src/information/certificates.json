@@ -28,5 +28,10 @@
         "name": "excelBasicToAvancedAndPowerBI",
         "instituteImage": "assets/institutes/G-Talent-Logo.jpg",
         "pdf": "certificado-microsoft-excel-basico-hasta-avanzado-y-power-bi-697787711716.pdf"
+    },
+    {
+        "name": "scrumMasterCertificacion",
+        "instituteImage": "assets/institutes/G-Talent-Logo.jpg",
+        "pdf": "ScrumMasterCertificacion.pdf"
     }
 ]
